@@ -86,16 +86,10 @@
       "toCoords": [22.652, 88.4467]
     },
     {
-      "from": "Bangalore (BLR)",
-      "fromCoords": [13.1986, 77.7066],
-      "to": "Kolkata (CCU)",
-      "toCoords": [22.652, 88.4467]
-    },
-    {
       "from": "Udaipur (UDR)",
       "fromCoords": [24.6177, 73.8961],
-      "to": "Bangalore (BLR)",
-      "toCoords": [13.1986, 77.7066]
+      "to": "Kolkata (CCU)",
+      "toCoords": [22.652, 88.4467]
     },
     {
       "from": "Vadodara (BDQ)",
@@ -132,6 +126,10 @@
     {
       "name": "Hyderabad (HYD)",
       "coords": [17.2403, 78.4294]
+    },
+    {
+      "name": "Bangalore (BLR)",
+      "coords": [13.1986, 77.7066]
     }
   ]
 }
